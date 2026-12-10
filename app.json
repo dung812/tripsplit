@@ -1,0 +1,94 @@
+{
+  "expo": {
+    "name": "Chia tiền nhóm",
+    "slug": "tripsplit",
+    "scheme": "tripsplit",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0B0D12",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "imageWidth": 160,
+      "backgroundColor": "#0B0D12"
+    },
+    "android": {
+      "package": "com.tripsplit.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B0D12",
+        "monochromeImage": "./assets/adaptive-mono.png"
+      },
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      "expo-asset",
+      [
+        "expo-quick-actions",
+        {
+          "androidIcons": {
+            "quick_add": "./assets/icon.png"
+          }
+        }
+      ],
+      "./plugins/withQuickAddWidget",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Cho phép chụp ảnh hóa đơn đính kèm khoản chi.",
+          "photosPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/BeVietnamPro-Regular.ttf",
+            "./assets/fonts/BeVietnamPro-Medium.ttf",
+            "./assets/fonts/BeVietnamPro-SemiBold.ttf",
+            "./assets/fonts/BeVietnamPro-Bold.ttf",
+            "./assets/fonts/Fraunces-Regular.ttf",
+            "./assets/fonts/Fraunces-Medium.ttf",
+            "./assets/fonts/Fraunces-MediumItalic.ttf"
+          ]
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": false,
+          "savePhotosPermission": "Cho phép lưu ảnh tổng kết vào Bộ sưu tập.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#0B0D12"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "49c895c6-8051-4e89-83e3-c75327da5462"
+      }
+    },
+    "owner": "knguyn16"
+  }
+}
